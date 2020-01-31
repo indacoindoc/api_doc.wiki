@@ -30,10 +30,15 @@ For the customers to be forwarded to the payment page the partner needs to place
 
 Parameters that need to be transmitted:
 **partner** - partner name in Indacoin system (string).
+
 **cur_from** - currency to be exchanged (USD, RUB, EUR, GBP, AUD, SEK, CAD, CHF, DKK, PLN, CZK, NOK) (string).
+
 **cur_to** - short_name of the cryptocurrency purchased, for instanсe, BTC, ETH, WAVES etc (string).
+
 **amount** - the amount of the currency to be exchanged (double). The minimal amount is 10 USD/EUR, the maximum - 6000 USD/EUR.
+
 **address** - wallet address, where the cryptocurrency will be deposited after the payment is processed (string).
+
 **user_id** - customer id in a seller system (string).
 
 All the requests should be sent to **https://indacoin.com/gw/payment_form**.
