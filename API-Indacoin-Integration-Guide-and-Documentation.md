@@ -29,6 +29,7 @@ For the customers to be forwarded to the payment page the partner needs to place
 **Important!** While testing the integration system it is requested to use the test bank card (4111 1111 1111 1111, any expiration date, more than the current date, any CVC/CVV) and testing **cur_to - INTT** (Indacoin Test Token). After checking the system functionality and efficiency you can start using real bank cards for the payment.
 
 Parameters that need to be transmitted:
+
 **partner** - partner name in Indacoin system (string).
 
 **cur_from** - currency to be exchanged (USD, RUB, EUR, GBP, AUD, SEK, CAD, CHF, DKK, PLN, CZK, NOK) (string).
