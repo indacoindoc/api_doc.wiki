@@ -92,6 +92,23 @@ https://indacoin.com/gw/payment_form?partner=bitcoinist&cur_from=USD&cur_to=BCD&
 
 **Finished** — the coins were received successfully by the user.
 
+## 3. API Integration
+
+### 3.1 API_DOC
+The description of the API can be found at:  https://indacoin.com/ru-RU/api_doc
+
+### 3.2. The simplest API integration algorithm
+Create a transaction and then generate links using transaction_id, partner name, and secret key.
+Example:
+
+`$transaction_id =; //get it from createTransaction method`
+
+`$string=$partnername."_".$transaction_id;`
+
+`$secret="secret";`
+
+`$sig = base64_encode(base64_encode(hash_hmac('sha256', $string, $secret,true)));`
+
 
 
 
