@@ -70,6 +70,29 @@ Below you can see the example of the payment form.
 Example of the link:
 https://indacoin.com/gw/payment_form?partner=bitcoinist&cur_from=USD&cur_to=BCD&amount=100&address=1CGETsHqcQC5xU9y3oh6FMpZE4UPKADy5m&user_id=test%40gmail.com
 
+### 2.2 Transaction statuses 
+
+**NotFound** — the transaction is not found, the payment did not make it to the transaction;
+
+**Chargeback** — a reversed money transfer to the customer ordered by the bank;
+
+**Declined** — the payment was declined most probably due to the bank card not supporting 3DS;
+
+**Cancelled** — the payment was not made within a few hours after the transaction had been created;
+
+**Failed** — common case, the payment failed due to the different reasons;
+ 
+**Draft** — the payment has not been made yet; 
+
+**Paid** — money was debited from the user’s bank account;
+
+**Verification** — the user started the verification process;
+
+**FundsSent** — the coins were sent out to the user’s wallet address, but it has not been received yet;
+
+**Finished** — the coins were received successfully by the user.
+
+
 
 
 
