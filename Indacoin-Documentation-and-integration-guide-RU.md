@@ -103,7 +103,21 @@ https://indacoin.com/gw/payment_form?partner=bitcoinist&cur_from=USD&cur_to=BCD&
 
 ## 3. Интеграция с использованием API
 
+### 3.1 API_DOC
 С описанием работы API можно ознакомиться по ссылке: https://indacoin.com/ru-RU/api_doc
+
+3.2. Простейший алгоритм интеграции по API
+Самый простой вариант интеграции предполагает создание транзакции методом createTransaction и последующую генерацию ссылки с использованием transaction_id, partnername и secret-ключа. 
+Пример:
+
+`$transaction_id =; //get it from createTransaction method`
+
+`$string=$partnername."_".$transaction_id;`
+
+`$secret="secret";`
+
+`$sig = base64_encode(base64_encode(hash_hmac('sha256', $string, $secret,true)));`
+
 
 
 
