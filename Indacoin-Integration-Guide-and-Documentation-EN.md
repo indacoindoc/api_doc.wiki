@@ -13,11 +13,11 @@ For the successful integration the seller’s website should be able to:
 
 ### 1.3. Additional features available for the partner while applying Indacoin payment system 
 1. Modification of the payment page design 
-To change the design of the payment page the partner needs to upload the custom CSS file in his personal account.
+To change the design of the payment page the partner needs to upload the custom CSS file in his personal account. (https://indacoin.com/gw/partneradmin)
 2. Partner notification about payment completion - Callback
-After the payment confirmation, we will send you a callback to the address that has been designated in your personal account. 
+After the payment confirmation, we will send you a callback to the address that has been designated in your personal account. (https://indacoin.com/gw/partneradmin)
 3. Creation of successful and failed payment pages on a partner platform
-The partner is capable to monitor the pages with successful and failed payments on his platform to where it will be redirected after the payment is processed. The links should be indicated in the personal account.
+The partner is capable to monitor the pages with successful and failed payments on his platform to where it will be redirected after the payment is processed. The links should be indicated in the personal account. (https://indacoin.com/gw/partneradmin)
 
 ### 1.4. Receiving the main information required for the integration
 The access will be granted to your personal account. The login should be input in the field “Partner” and the password in the field “Secret”.
