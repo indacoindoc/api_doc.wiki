@@ -39,7 +39,7 @@ Parameters that need to be transmitted:
 All the requests should be sent to **https://indacoin.com/gw/payment_form**.
 
 Below you can see the example of the payment form. 
-`<form action=”https://indacoin.com/gw/fiat” method="GET">
+<form action=”https://indacoin.com/gw/fiat” method="GET">
 <input type="hidden" name="partner" value="YourPartnerName" />
 <input type="hidden" name="cur_from" value="USD" />
 <input type="hidden" name="cur_to" value="BTC" />
@@ -48,7 +48,8 @@ Below you can see the example of the payment form.
 <input type="hidden" name="user_id" value="1" />
 <input type="submit" value="Buy" />
 </form>
-`
+
+
 
 Example of the link:
 https://indacoin.com/gw/payment_form?partner=bitcoinist&cur_from=USD&cur_to=BCD&amount=100&address=1CGETsHqcQC5xU9y3oh6FMpZE4UPKADy5m&user_id=test%40gmail.com
