@@ -46,7 +46,7 @@ All the requests should be sent to **https://indacoin.com/gw/payment_form**.
 
 Below you can see the example of the payment form. 
 
-`<form action=”https://indacoin.com/gw/fiat” method="GET">`
+`<form action=https://indacoin.com/gw/payment_form method="GET">`
 
 `<input type="hidden" name="partner" value="YourPartnerName" />`
 
