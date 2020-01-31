@@ -101,6 +101,9 @@ https://indacoin.com/gw/payment_form?partner=bitcoinist&cur_from=USD&cur_to=BCD&
 
 **Finished** — монеты были успешно получены пользователем.
 
+## 3. Интеграция с использованием API
+
+С описанием работы API можно ознакомиться по ссылке: https://indacoin.com/ru-RU/api_doc
 
 
 
